@@ -1,5 +1,5 @@
 ## Getting started
-### Current latest-version:
+### Current latest-version
 [![Maven Central](https://img.shields.io/maven-central/v/io.github.wflin2020/ktext.svg?label=Maven%20Central)](https://search.maven.org/search?q=g:%22io.github.wflin2020%22%20AND%20a:%22ktext%22)
 
 
