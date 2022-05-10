@@ -46,7 +46,7 @@ val text = """
 """.trimIndent()
 ```
 
-####assetsToString(fileName: String)
+#### assetsToString(fileName: String)
 ```
 assetsToString("devices.json"))
 ```
