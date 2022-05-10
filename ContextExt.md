@@ -1,19 +1,19 @@
-#### getColorCompat(@ColorRes id: Int)
+* getColorCompat(@ColorRes id: Int)
 ```
 binding.tv.setBackgroundColor(getColorCompat(R.color.white))
 ```
 
-#### getDrawableCompat(@DrawableRes id: Int)
+* getDrawableCompat(@DrawableRes id: Int)
 ```
 binding.tv.background = getDrawableCompat(R.drawable.ic_launcher_foreground)
 ```
 
-#### intent()
+* intent()
 ```
 startActivity(intent<MainActivity>())
 ```
 
-#### intent(body: Intent.() -> Unit)
+* intent(body: Intent.() -> Unit)
 ```
 val intent = intent<MainActivity> {
     putExtra("json", assetsToString("devices.json"))
@@ -21,24 +21,24 @@ val intent = intent<MainActivity> {
 startActivity(intent)
 ```
 
-#### launch()
+* launch()
 ```
 launch<MainActivity>()
 ```
 
-#### launch(body: Intent.() -> Unit)
+* launch(body: Intent.() -> Unit)
 ```
 launch<MainActivity> {
     putExtra("json", assetsToString("devices.json"))
 }
 ```
 
-#### startService()
+* startService()
 ```
 startService<RecordService>()
 ```
 
-#### versionCode, versionName
+* versionCode, versionName
 ```
 val text = """
     versionName:$versionName,
@@ -46,18 +46,18 @@ val text = """
 """.trimIndent()
 ```
 
-#### assetsToString(fileName: String)
+* assetsToString(fileName: String)
 ```
 assetsToString("devices.json"))
 ```
 
-#### copyToClipboard(content: String)
+* copyToClipboard(content: String)
 ```
 copyToClipboard("This is a test message!")
 ```
 
 
-#### hasPermission(vararg permissions: String)
+* hasPermission(vararg permissions: String)
 ```
 val hasPermission = hasPermission(
     Manifest.permission.RECORD_AUDIO,
@@ -65,12 +65,12 @@ val hasPermission = hasPermission(
 )
 ```
 
-#### getBoolean(@BoolRes id: Int)
+* getBoolean(@BoolRes id: Int)
 ```
 getBoolean(R.bool.goNext)
 ```
 
-#### getInteger(@IntegerRes id: Int) 
+* getInteger(@IntegerRes id: Int) 
 ```
 getInteger(R.integer.material_motion_duration_long_1)
 ```
