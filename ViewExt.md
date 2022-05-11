@@ -67,8 +67,9 @@ binding.btnSwitch.click({
     &ensp; &ensp; dispatcher: CoroutineDispatcher = Dispatchers.Main <br>
 ): Job?
 ```
-// need acitvity-1.2.0、fragment-1.3.0、appcompat-1.3.0 or laster
+// need acitvity-1.2.0、fragment-1.3.0、appcompat-1.3.0 or latest
 // see https://developer.android.com/jetpack/androidx/releases/lifecycle
+// implementation "org.jetbrains.kotlinx:kotlinx-coroutines-android:version"
 binding.tv.postDelayByLifecycle({
     // do something here
 }, 1500)
