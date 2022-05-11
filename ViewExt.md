@@ -41,10 +41,10 @@ binding.btn.resize(w, h)
   setPaddingStart(start: Int) <br>
   setPaddingEnd(end: Int)
 ```
-binding.tv.setMarginTop(20f.dp.toInt())
-binding.tv.setMarginBottom(20f.dp.toInt())
-binding.tv.setMarginStart(20f.dp.toInt())
-binding.tv.setMarginEnd(60f.dp.toInt())
+binding.tv.setPaddingTop(20f.dp.toInt())
+binding.tv.setPaddingBottom(20f.dp.toInt())
+binding.tv.setPaddingStart(20f.dp.toInt())
+binding.tv.setPaddingEnd(20f.dp.toInt())
 ```
 
 * click(block: () -> Unit)
