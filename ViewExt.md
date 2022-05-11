@@ -44,7 +44,7 @@ binding.btn.resize(w, h)
 binding.tv.setMarginTop(20f.dp.toInt())
 binding.tv.setMarginBottom(20f.dp.toInt())
 binding.tv.setMarginStart(20f.dp.toInt())
- binding.tv.setMarginEnd(60f.dp.toInt())
+binding.tv.setMarginEnd(60f.dp.toInt())
 ```
 
 * click(block: () -> Unit)
