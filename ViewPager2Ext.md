@@ -38,7 +38,13 @@ binding.vp2.onPageSelected {
      &ensp;  &ensp; onSelected: (position: Int) -> Unit = { _ -> } <br>
 ) 
 ```
-
+binding.vp2.setPageChangeCallback({
+    // do something here
+}, { pos, posOffset, posOffsetPixels ->
+    // do something here
+}, {
+    // do something here
+})
 ```
 
 * back(animate: Boolean = true)
